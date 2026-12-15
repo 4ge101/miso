@@ -1,0 +1,57 @@
+[package]
+name = "miso_core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "MISO core: identity, end-to-end encryption, mesh routing, encrypted storage and backups"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "miso_core"
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "uniffi-bindgen.rs"
+required-features = ["bindgen"]
+
+[features]
+bindgen = ["uniffi/cli"]
+
+[dependencies]
+# Argon2id: memory-hard key derivation for encrypted backups.
+argon2 = { version = "0.6.0", default-features = false, features = ["alloc", "zeroize"] }
+# Base64url encoding of invitation codes (QR payloads).
+base64 = "0.23.1"
+# XChaCha20-Poly1305 for the local database fields and backup files.
+chacha20poly1305 = "0.11.0"
+# Operating-system CSPRNG.
+getrandom = "0.4.4"
+hkdf = "0.13.0"
+hmac = "0.13.0"
+# RFC 9180 HPKE (X25519, HKDF-SHA256, ChaCha20-Poly1305): recipient-only envelopes for relayed packets.
+hpke = { version = "0.15.2", default-features = false, features = ["alloc", "getrandom", "x25519", "chacha"] }
+# Compact, bounded binary wire format.
+postcard = { version = "1.2.0", default-features = false, features = ["alloc"] }
+# SQLite (compiled from source) for crash-safe local storage.
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+# Only used to serialise vodozemac pickles before encrypting them.
+serde_json = "1.0.157"
+sha2 = "0.11.3"
+# Noise_NN link encryption between two directly connected devices.
+snow = { version = "0.10.3", default-features = false, features = ["std", "default-resolver", "use-chacha20poly1305", "use-sha2", "use-curve25519", "use-getrandom"] }
+thiserror = "2.0.21"
+uniffi = "0.33.0"
+# Olm (X3DH-style 3DH + Double Ratchet), audited implementation by the Matrix.org Foundation.
+vodozemac = { version = "0.12.0", default-features = false }
+zeroize = { version = "1.9.2", features = ["derive"] }
+
+[profile.dev.package."*"]
+# Argon2 and curve arithmetic are unbearably slow unoptimised; keep tests fast.
+opt-level = 2
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+strip = true

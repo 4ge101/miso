@@ -1,0 +1,14 @@
+/home/sami/codeDNA/miso/relay/target/debug/deps/serde-b6bf2cbe00f46849.d: /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/sami/codeDNA/miso/relay/target/debug/build/serde-8dbab7f2ac659a05/out/private.rs
+
+/home/sami/codeDNA/miso/relay/target/debug/deps/libserde-b6bf2cbe00f46849.rlib: /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/sami/codeDNA/miso/relay/target/debug/build/serde-8dbab7f2ac659a05/out/private.rs
+
+/home/sami/codeDNA/miso/relay/target/debug/deps/libserde-b6bf2cbe00f46849.rmeta: /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/sami/codeDNA/miso/relay/target/debug/build/serde-8dbab7f2ac659a05/out/private.rs
+
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/home/sami/codeDNA/miso/relay/target/debug/build/serde-8dbab7f2ac659a05/out/private.rs:
+
+# env-dep:OUT_DIR=/home/sami/codeDNA/miso/relay/target/debug/build/serde-8dbab7f2ac659a05/out

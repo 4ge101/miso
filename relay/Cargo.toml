@@ -1,0 +1,17 @@
+[package]
+name = "miso_relay"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Minimal, privacy-conscious, accountless WebSocket relay for MISO encrypted envelopes"
+
+[dependencies]
+base64 = "0.23.1"
+getrandom = "0.4.4"
+miso_core = { path = "../rust" }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+strip = true

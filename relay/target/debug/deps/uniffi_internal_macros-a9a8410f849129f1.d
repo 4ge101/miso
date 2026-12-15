@@ -1,0 +1,8 @@
+/home/sami/codeDNA/miso/relay/target/debug/deps/uniffi_internal_macros-a9a8410f849129f1.d: /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/lib.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/checksum.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/map_node.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/node.rs
+
+/home/sami/codeDNA/miso/relay/target/debug/deps/libuniffi_internal_macros-a9a8410f849129f1.so: /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/lib.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/checksum.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/map_node.rs /home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/node.rs
+
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/lib.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/checksum.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/map_node.rs:
+/home/sami/codeDNA/miso/.cache/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/uniffi_internal_macros-0.33.0/src/node.rs:

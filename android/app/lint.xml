@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Generated UniFFI Kotlin bindings guard java.lang.ref.Cleaner via runtime checks -->
+    <issue id="NewApi">
+        <ignore path="src/main/java/miso/core/miso_core.kt" />
+    </issue>
+</lint>

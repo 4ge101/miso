@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MISO</string>
+    <string name="mesh_channel_name">Offline Bluetooth Mesh</string>
+    <string name="mesh_channel_description">Shows when MISO is actively discovering nearby devices and relaying encrypted messages over Bluetooth.</string>
+    <string name="mesh_notification_title">MISO nearby messaging active</string>
+    <string name="mesh_notification_body">Discovering nearby devices and relaying encrypted messages over Bluetooth.</string>
+</resources>
