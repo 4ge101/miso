@@ -223,7 +223,6 @@ fn handle_client(mut stream: TcpStream, state: RelayState, active_conns: Arc<Ato
                         }
                     }
                     RelayClientMsg::Auth { .. } => {
-                        // Already authenticated; ignore duplicate auth.
                     }
                 }
             }
