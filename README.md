@@ -2,4 +2,4 @@
 
 ## 4ge101
 
-Your security matters
+Our security matters
